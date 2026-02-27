@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "842729650445",
+    "project_id": "socialconnect-5ac1b",
+    "storage_bucket": "socialconnect-5ac1b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842729650445:android:fd61e2a2acba0fca841844",
+        "android_client_info": {
+          "package_name": "com.socialconnect.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYQ0HIwZGX12aVE5tQ28Zqe3WrOlvZs6g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
